@@ -1,4 +1,4 @@
-<a href="https://lorenciano.pages.dev"><img src="img/banner.webp" width="100%" alt="Lorenciano Dramayo. Full-stack developer. Web apps, internal tools and integrations, built in the Philippines."></a>
+<a href="https://lorenciano.pages.dev"><img src="img/banner.webp" width="100%" alt="Lorenciano Dramayo. Building for the web since 2014. Available for freelance projects."></a>
 
 **[Portfolio](https://lorenciano.pages.dev) · [LinkedIn](https://www.linkedin.com/in/lorenciano-dramayo) · [Otoq](https://getotoq.com)**
 
