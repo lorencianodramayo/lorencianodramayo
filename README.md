@@ -15,6 +15,10 @@ I started in 2014 making websites and ads, then moved on to building the softwar
 
 Otoq is live. Kitreo and TweakTrack are in development, and BriefToShip is a prototype. Screens show sample data.
 
+## Open source
+
+**[untaken](https://github.com/lorencianodramayo/untaken)**: a command-line tool that finds open-source issues nobody is already working on. It skips the ones that already have a pull request, or that someone has claimed in the comments.
+
 ## What I build with
 
 <img src="img/stack.webp" width="100%" alt="TypeScript, React, Next.js, Node.js, Tailwind CSS, PostgreSQL, MongoDB, GraphQL, Python, FastAPI and Puppeteer">
